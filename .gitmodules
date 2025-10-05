@@ -1,0 +1,6 @@
+[submodule "230-WRAMP"]
+	path = 230-WRAMP
+	url = https://github.com/ellari-uni/230-WRAMP.git
+[submodule "COMPX230-Labs"]
+	path = COMPX230-Labs
+	url = https://github.com/ellari-uni/COMPX230-Labs.git
